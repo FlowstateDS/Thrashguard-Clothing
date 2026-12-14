@@ -92,6 +92,8 @@ h1 em{display:block;color:var(--red);font-style:inherit}
 .brand-intro-copy p{margin:0 0 1.15em}
 .brand-intro-copy p:last-child{margin-bottom:0}
 @media(max-width:760px){.brand-intro .wrap{grid-template-columns:minmax(0,1fr);gap:22px}}
+
+.printful-products .product .image:after{content:none}.printful-products .product img{width:100%;height:100%;object-fit:contain;display:block;background:#171717}
 </style>
 </head>
 <body>
@@ -127,7 +129,7 @@ h1 em{display:block;color:var(--red);font-style:inherit}
     </div>
   </section>
   <div class="strip"><div class="wrap"><span>01 / THRASHGUARD</span><span>INDEPENDENT CLOTHING</span><span>FIRST COLLECTION / COMING SOON</span></div></div>
-  <section class="collection" id="collection"><div class="wrap"><p class="eyebrow">Collection concept</p><div class="sectionhead"><h2>First drop.</h2><p>Proposed product categories for the storefront. Final garments and pricing are yet to be confirmed.</p></div><div class="cards">
+  <section class="collection" id="collection"><div class="wrap"><p class="eyebrow">Collection concept</p><div class="sectionhead"><h2>First drop.</h2><p id="catalogue-status" aria-live="polite">Proposed product categories for the storefront. Final garments and pricing are yet to be confirmed.</p></div><div class="cards">
     <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 28L113 20Q130 40 147 20L169 28L229 53L207 99L179 86V178H81V86L53 99L31 53Z" fill="#191919" stroke="#575757" stroke-width="1.5"/><path d="M113 20Q130 49 147 20" stroke="#555" stroke-width="6" fill="none"/><text x="130" y="91" text-anchor="middle" font-size="13" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-1">THRASHGUARD</text></svg></div><figcaption><strong>Graphic T-shirts</strong><small>Proposed</small></figcaption></figure>
     <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 47Q97 4 130 6Q163 4 169 47L189 55L218 161L192 169L177 108L177 185H83V108L68 169L42 161L71 55Z" fill="#1c1c1c" stroke="#595959" stroke-width="1.5"/><path d="M103 41Q130 2 157 41L130 65Z" fill="#111" stroke="#555"/><path d="M119 58L116 89M141 58L144 89M100 151L111 132H149L160 151L156 166H104Z" fill="none" stroke="#555" stroke-width="2"/><text x="130" y="107" text-anchor="middle" font-size="11" font-weight="900" font-style="italic" fill="#f5f3ee" letter-spacing="-.5">THRASHGUARD</text></svg></div><figcaption><strong>Hoodies</strong><small>Proposed</small></figcaption></figure>
     <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M54 124Q43 42 120 29Q198 24 212 120L193 141L87 145Z" fill="#202020" stroke="#5b5b5b" stroke-width="1.5"/><path d="M54 124Q111 109 193 141Q229 162 193 174Q155 186 79 152Z" fill="#141414" stroke="#5b5b5b" stroke-width="1.5"/><path d="M120 29Q147 55 143 122" fill="none" stroke="#555"/><text x="119" y="101" text-anchor="middle" font-size="22" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-2">TG</text></svg></div><figcaption><strong>Accessories</strong><small>Proposed</small></figcaption></figure>
@@ -135,4 +137,5 @@ h1 em{display:block;color:var(--red);font-style:inherit}
   <section class="about" id="about"><div class="wrap"><div><p class="eyebrow">The brand</p><h2>Thrashguard<br>Clothing.</h2></div><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div></section>
 </main>
 <footer class="foot"><div class="wrap"><a href="#top" class="logo">THRASH<span>GUARD</span></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
+<script src="printful-catalogue.js" defer></script>
 </body></html>
