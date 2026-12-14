@@ -1,10 +1,119 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thrashguard Clothing | Coming Soon</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#fff;font-family:Arial,Helvetica,sans-serif;text-align:center}main{padding:24px}h1{font-size:clamp(2rem,9vw,5rem);letter-spacing:-.055em;margin:0}p{font-size:1.1rem;color:#ddd;letter-spacing:.12em}small{color:#aaa}</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thrashguard Clothing — Storefront concept</title>
+<style>
+:root{
+  --bg:#050505;
+  --bg-soft:#101010;
+  --paper:#f5f3ee;
+  --red:#ff5a36;
+  --muted:#aaa59d;
+  --line:#2a2a2a;
+  --tile-a:#ffffff;
+  --tile-b:#000000;
+  --wide:1280px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+.wrap{width:min(var(--wide),calc(100% - 96px));margin:auto}
+.notice{text-align:center;background:var(--red);color:#111;padding:10px 14px;font-size:11px;letter-spacing:.18em;font-weight:900}
+.nav{border-bottom:1px solid var(--line);background:rgba(5,5,5,.92);backdrop-filter:blur(10px)}
+.nav .wrap{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:24px;font-weight:1000;letter-spacing:-.085em;font-style:italic;text-decoration:none;white-space:nowrap}.logo span{color:var(--red)}
+nav{display:flex;align-items:center;gap:30px}
+nav a,.status{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
+.status{color:var(--muted)}
+.hero{overflow:hidden;border-bottom:1px solid var(--line);position:relative;background:var(--bg)}
+.hero:before{content:"";position:absolute;inset:0;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 120px 120px;pointer-events:none}
+
+.hero .wrap{position:relative;z-index:1;min-height:580px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:34px;padding:72px 0}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 22px}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(56px,7vw,112px);line-height:.82;letter-spacing:-.09em;margin:0 0 26px;font-weight:1000;font-style:italic;text-transform:uppercase;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+h1 em{display:block;color:var(--red);font-style:inherit}
+.lead{color:#d7d2ca;font-size:18px;line-height:1.55;max-width:470px;margin-bottom:30px}
+.hero-copy{max-width:590px;background:#000;padding:clamp(20px,3vw,38px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+.hero-meta li{border:1px solid #4a4a4a;background:rgba(0,0,0,.35);padding:10px 14px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.btn{display:inline-flex;background:var(--red);color:#111;align-items:center;gap:40px;padding:18px 23px;font-size:12px;font-weight:900;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;border:1px solid var(--red)}
+.btn:hover{background:var(--paper);border-color:var(--paper)}
+.btn.secondary{background:transparent;color:var(--paper);border-color:#666;margin-left:10px}.btn.secondary:hover{background:#151515;color:var(--paper);border-color:var(--paper)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.art{position:relative;min-width:0;margin:0;display:grid;place-items:center;isolation:isolate;background:#000}.art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.art:before{content:none}
+.art svg{width:100%;height:auto;max-height:510px;overflow:visible;filter:drop-shadow(0 15px 35px rgba(0,0,0,.45))}
+.art .label{position:absolute;right:0;bottom:0;background:#000;padding:6px;color:#fff;font-size:10px;letter-spacing:.16em}
+.strip{border-bottom:1px solid var(--line);padding:14px 0;background:#080808}
+.strip .wrap{display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.16em}.strip span:first-child{color:var(--red)}
+.collection{background:#0c0c0c;color:var(--paper);padding:78px 0 88px}
+.collection .eyebrow{color:var(--red)}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}
+.sectionhead h2,.about h2{font-size:clamp(38px,6vw,84px);font-style:italic;letter-spacing:-.075em;line-height:.95;margin:0;font-weight:1000;text-transform:uppercase}
+.sectionhead p{max-width:320px;color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.product{margin:0;min-width:0}
+.product .image{aspect-ratio:1.12;background:linear-gradient(180deg,#181818,#101010);border:1px solid #2d2d2d;display:grid;place-items:center;position:relative;overflow:hidden}
+
+.product .image:after{content:'CONCEPT / NOT FOR SALE';position:absolute;bottom:12px;left:12px;color:#8a857d;font-size:9px;font-weight:700;letter-spacing:.12em}
+.product svg{width:73%;height:73%;position:relative;z-index:1}
+.product figcaption{padding:14px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.product strong{font-size:17px;letter-spacing:-.04em}
+.product small{font-size:10px;color:#8a857d;text-transform:uppercase;font-weight:800;letter-spacing:.09em}
+.about{padding:70px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-soft)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about p:last-child{color:var(--muted);line-height:1.65;max-width:480px;margin:0}
+.foot{padding:27px 0;background:#080808}.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot small{color:var(--muted);font-size:11px}.draft{color:var(--red);text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.1em}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .nav .wrap{min-height:65px;flex-wrap:wrap;padding:14px 0;gap:12px}
+  nav{gap:16px}
+  nav a,.status{font-size:10px}.status{display:none}
+  .hero .wrap{min-height:0;grid-template-columns:1fr;padding:42px 0 28px;gap:12px}
+  .hero h1{font-size:clamp(42px,10vw,82px)}
+  .art{min-height:0;height:auto}.art img{width:100%;height:auto}
+  .hero-meta li{font-size:10px;padding:9px 10px}
+  .strip .wrap{font-size:9px;letter-spacing:.05em;flex-wrap:wrap}
+  .collection{padding:48px 0}.sectionhead{display:block}.sectionhead h2{margin-bottom:14px}
+  .cards{grid-template-columns:1fr;gap:24px}.product .image{aspect-ratio:1.5}
+  .about .wrap{grid-template-columns:1fr}.about{padding:48px 0}
+  .foot .wrap{flex-wrap:wrap}
+}
+</style>
 </head>
-<body><main><h1>THRASHGUARD</h1><p>CLOTHING / COMING SOON</p><small>Website in development.</small></main></body>
-</html>
+<body>
+<div class="notice">THRASHGUARD / STORE IN DEVELOPMENT</div>
+<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage">THRASH<span>GUARD</span></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div></header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent clothing / 001</p>
+        <h1>Blackout<em>energy.</em></h1>
+        <p class="lead">Independent clothing. Bold graphics. The first collection is coming.</p>
+        <ul class="hero-meta" aria-label="Brand direction tags">
+          <li>Black base</li>
+          <li>Checkerboard hero</li>
+          <li>Streetwear attitude</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#collection" class="btn">Explore collection <span aria-hidden="true">↗</span></a>
+          <a href="#about" class="btn secondary">About Thrashguard <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <figure class="art"><img src="assets/thrashguard-grappling.webp" width="1440" height="810" alt="Two Brazilian jiu-jitsu competitors fighting for grips in a standing match, in black and white." fetchpriority="high"></figure>
+    </div>
+  </section>
+  <div class="strip"><div class="wrap"><span>01 / THRASHGUARD</span><span>INDEPENDENT CLOTHING</span><span>FIRST COLLECTION / COMING SOON</span></div></div>
+  <section class="collection" id="collection"><div class="wrap"><p class="eyebrow">Collection concept</p><div class="sectionhead"><h2>First drop.</h2><p>Proposed product categories for the storefront. Final garments and pricing are yet to be confirmed.</p></div><div class="cards">
+    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 28L113 20Q130 40 147 20L169 28L229 53L207 99L179 86V178H81V86L53 99L31 53Z" fill="#191919" stroke="#575757" stroke-width="1.5"/><path d="M113 20Q130 49 147 20" stroke="#555" stroke-width="6" fill="none"/><text x="130" y="91" text-anchor="middle" font-size="13" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-1">THRASHGUARD</text></svg></div><figcaption><strong>Graphic T-shirts</strong><small>Proposed</small></figcaption></figure>
+    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 47Q97 4 130 6Q163 4 169 47L189 55L218 161L192 169L177 108L177 185H83V108L68 169L42 161L71 55Z" fill="#1c1c1c" stroke="#595959" stroke-width="1.5"/><path d="M103 41Q130 2 157 41L130 65Z" fill="#111" stroke="#555"/><path d="M119 58L116 89M141 58L144 89M100 151L111 132H149L160 151L156 166H104Z" fill="none" stroke="#555" stroke-width="2"/><text x="130" y="107" text-anchor="middle" font-size="11" font-weight="900" font-style="italic" fill="#f5f3ee" letter-spacing="-.5">THRASHGUARD</text></svg></div><figcaption><strong>Hoodies</strong><small>Proposed</small></figcaption></figure>
+    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M54 124Q43 42 120 29Q198 24 212 120L193 141L87 145Z" fill="#202020" stroke="#5b5b5b" stroke-width="1.5"/><path d="M54 124Q111 109 193 141Q229 162 193 174Q155 186 79 152Z" fill="#141414" stroke="#5b5b5b" stroke-width="1.5"/><path d="M120 29Q147 55 143 122" fill="none" stroke="#555"/><text x="119" y="101" text-anchor="middle" font-size="22" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-2">TG</text></svg></div><figcaption><strong>Accessories</strong><small>Proposed</small></figcaption></figure>
+  </div></div></section>
+  <section class="about" id="about"><div class="wrap"><div><p class="eyebrow">The brand</p><h2>Thrashguard<br>Clothing.</h2></div><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><a href="#top" class="logo">THRASH<span>GUARD</span></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
+</body></html>
