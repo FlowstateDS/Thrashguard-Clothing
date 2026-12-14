@@ -1,52 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en-GB">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Thrashguard Clothing — Storefront concept</title>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Thrashguard Clothing | BJJ, Surf &amp; Lifestyle</title>
 <style>
-:root{
-  --bg:#050505;
-  --bg-soft:#101010;
-  --paper:#f5f3ee;
-  --red:#ff5a36;
-  --muted:#aaa59d;
-  --line:#2a2a2a;
-  --tile-a:#ffffff;
-  --tile-b:#000000;
-  --wide:1280px
-}
+:root{--bg:#000;--bg-soft:#0a0a0a;--paper:#f5f5f5;--red:#ff5a36;--muted:#b2b2b2;--line:#262626;--wide:1280px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--paper);font-family:Arial,Helvetica,sans-serif}
 a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}
 .wrap{width:min(var(--wide),calc(100% - 96px));margin:auto}
 .notice{text-align:center;background:var(--red);color:#111;padding:10px 14px;font-size:11px;letter-spacing:.18em;font-weight:900}
-.nav{border-bottom:1px solid var(--line);background:rgba(5,5,5,.92);backdrop-filter:blur(10px)}
-.nav .wrap{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.logo{font-size:24px;font-weight:1000;letter-spacing:-.085em;font-style:italic;text-decoration:none;white-space:nowrap}.logo span{color:var(--red)}
-nav{display:flex;align-items:center;gap:30px}
+.nav{background:#000;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+.nav .wrap{min-height:74px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.logo{display:inline-flex;align-items:center;flex-shrink:0;text-decoration:none}
+.logo img{display:block;width:clamp(200px,24vw,360px);height:auto}
+nav{display:flex;align-items:center;gap:24px}
 nav a,.status{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
 .status{color:var(--muted)}
-.hero{overflow:hidden;border-bottom:1px solid var(--line);position:relative;background:var(--bg)}
-.header-checkerboard{height:32px;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 32px 32px;pointer-events:none}@media(max-width:760px){.header-checkerboard{height:24px;background-size:24px 24px}}
-
-.hero .wrap{position:relative;z-index:1;min-height:580px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:34px;padding:72px 0}
+.header-checkerboard{height:20px;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 20px 20px;border-top:1px solid #111;border-bottom:1px solid #111}
+.hero{overflow:hidden;border-bottom:1px solid var(--line);position:relative;background:#000}
+.hero .wrap{position:relative;z-index:1;min-height:520px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:28px;padding:42px 0 52px}
 .eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 22px}
-h1,h2,p{margin-top:0}
-h1{font-size:clamp(56px,7vw,112px);line-height:.82;letter-spacing:-.09em;margin:0 0 26px;font-weight:1000;font-style:italic;text-transform:uppercase;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+h1,h2,p{margin-top:0} h1{font-size:clamp(56px,7vw,112px);line-height:.82;letter-spacing:-.09em;margin:0 0 26px;font-weight:1000;font-style:italic;text-transform:uppercase;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 h1 em{display:block;color:var(--red);font-style:inherit}
 .lead{color:#d7d2ca;font-size:18px;line-height:1.55;max-width:470px;margin-bottom:30px}
-.hero-copy{max-width:590px;background:#000;padding:clamp(20px,3vw,38px)}
+.hero-copy{max-width:590px;background:#000;padding:clamp(18px,2.4vw,28px)}
 .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
 .hero-meta li{border:1px solid #4a4a4a;background:rgba(0,0,0,.35);padding:10px 14px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .btn{display:inline-flex;background:var(--red);color:#111;align-items:center;gap:40px;padding:18px 23px;font-size:12px;font-weight:900;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;border:1px solid var(--red)}
 .btn:hover{background:var(--paper);border-color:var(--paper)}
 .btn.secondary{background:transparent;color:var(--paper);border-color:#666;margin-left:10px}.btn.secondary:hover{background:#151515;color:var(--paper);border-color:var(--paper)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
-.art{position:relative;min-width:0;margin:0;display:grid;place-items:center;isolation:isolate;background:#000}.art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.art:before{content:none}
-.art svg{width:100%;height:auto;max-height:510px;overflow:visible;filter:drop-shadow(0 15px 35px rgba(0,0,0,.45))}
-.art .label{position:absolute;right:0;bottom:0;background:#000;padding:6px;color:#fff;font-size:10px;letter-spacing:.16em}
+.art{position:relative;min-width:0;margin:0;display:grid;place-items:center;isolation:isolate;background:#000;border:1px solid #202020}
+.art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.brand-intro{background:#000;color:var(--paper);padding:clamp(48px,7vw,96px) 0;border-bottom:1px solid var(--line)}
+.brand-intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.brand-intro h2{font-size:clamp(2rem,3.7vw,3.65rem);line-height:1.12;letter-spacing:-.045em;font-weight:500;margin:0;overflow-wrap:break-word}
+.brand-intro h2 strong{font-weight:900}
+.brand-intro-copy{max-width:64ch;font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.75;color:#e0e0e0}
+.brand-intro-copy p{margin:0 0 1.15em}
+.brand-intro-copy p:last-child{margin-bottom:0}
 .strip{border-bottom:1px solid var(--line);padding:14px 0;background:#080808}
 .strip .wrap{display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.16em}.strip span:first-child{color:var(--red)}
 .collection{background:#0c0c0c;color:var(--paper);padding:78px 0 88px}
@@ -57,87 +52,162 @@ h1 em{display:block;color:var(--red);font-style:inherit}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .product{margin:0;min-width:0}
 .product .image{aspect-ratio:1.12;background:linear-gradient(180deg,#181818,#101010);border:1px solid #2d2d2d;display:grid;place-items:center;position:relative;overflow:hidden}
-
 .product .image:after{content:'CONCEPT / NOT FOR SALE';position:absolute;bottom:12px;left:12px;color:#8a857d;font-size:9px;font-weight:700;letter-spacing:.12em}
 .product svg{width:73%;height:73%;position:relative;z-index:1}
 .product figcaption{padding:14px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .product strong{font-size:17px;letter-spacing:-.04em}
 .product small{font-size:10px;color:#8a857d;text-transform:uppercase;font-weight:800;letter-spacing:.09em}
-.about{padding:70px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-soft)}
+.about{padding:70px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#000}
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-copy h2{margin-bottom:24px}
 .about p:last-child{color:var(--muted);line-height:1.65;max-width:480px;margin:0}
-.foot{padding:27px 0;background:#080808}.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot small{color:var(--muted);font-size:11px}.draft{color:var(--red);text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.1em}
+.about-mark{margin:0;display:grid;place-items:center}
+.about-mark img{display:block;width:min(100%,390px);height:auto}
+.foot{padding:27px 0;background:#080808} .foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px} .foot small{color:var(--muted);font-size:11px} .draft{color:var(--red);text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.1em} .foot .logo img{width:180px}
 @media(max-width:760px){
   .wrap{width:calc(100% - 36px)}
-  .nav .wrap{min-height:65px;flex-wrap:wrap;padding:14px 0;gap:12px}
-  nav{gap:16px}
-  nav a,.status{font-size:10px}.status{display:none}
+  .nav .wrap{min-height:60px;flex-wrap:wrap;padding:10px 0;gap:10px}
+  .logo img{width:190px}
+  nav{gap:16px} nav a,.status{font-size:10px} .status{display:none}
+  .header-checkerboard{height:16px;background-size:16px 16px}
   .hero .wrap{min-height:0;grid-template-columns:1fr;padding:42px 0 28px;gap:12px}
   .hero h1{font-size:clamp(42px,10vw,82px)}
-  .art{min-height:0;height:auto}.art img{width:100%;height:auto}
+  .art{min-height:0;height:auto} .art img{width:100%;height:auto}
   .hero-meta li{font-size:10px;padding:9px 10px}
   .strip .wrap{font-size:9px;letter-spacing:.05em;flex-wrap:wrap}
-  .collection{padding:48px 0}.sectionhead{display:block}.sectionhead h2{margin-bottom:14px}
-  .cards{grid-template-columns:1fr;gap:24px}.product .image{aspect-ratio:1.5}
-  .about .wrap{grid-template-columns:1fr}.about{padding:48px 0}
+  .collection{padding:48px 0} .sectionhead{display:block} .sectionhead h2{margin-bottom:14px}
+  .cards{grid-template-columns:1fr;gap:24px} .product .image{aspect-ratio:1.5}
+  .about .wrap,.brand-intro .wrap{grid-template-columns:1fr} .about{padding:48px 0}
+  .about-mark img{width:min(75%,300px)} .about-mark{margin-top:10px}
   .foot .wrap{flex-wrap:wrap}
 }
 
-/* Brand introduction directly below the hero */
-.brand-intro{background:#000;color:var(--paper);padding:clamp(48px,7vw,96px) 0;border-bottom:1px solid var(--line)}
-.brand-intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.brand-intro h2{font-size:clamp(2rem,3.7vw,3.65rem);line-height:1.12;letter-spacing:-.045em;font-weight:500;margin:0;overflow-wrap:break-word}
-.brand-intro h2 strong{font-weight:900}
-.brand-intro-copy{max-width:64ch;font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.75;color:#e0e0e0}
-.brand-intro-copy p{margin:0 0 1.15em}
-.brand-intro-copy p:last-child{margin-bottom:0}
-@media(max-width:760px){.brand-intro .wrap{grid-template-columns:minmax(0,1fr);gap:22px}}
+:root{--red:#ffe100}.notice{background:#ffe100;color:#000;font-size:10px;border-bottom:1px solid #ffe100}.nav .wrap{min-height:100px;padding:17px 0 20px}.nav .logo img{width:clamp(200px,24vw,330px)}.header-checkerboard{height:20px;background-size:20px 20px}.sectionhead h2,.about h2,.brand-intro h2,.eyebrow{color:#ffe100}.btn{background:#ffe100;border-color:#ffe100;color:#000}
+.campaign{background:#000;position:relative;border-bottom:1px solid #222}.campaign-window{overflow:hidden;position:relative;touch-action:pan-y}.campaign-track{display:flex;transition:transform 650ms cubic-bezier(.22,.68,.35,1);will-change:transform}.campaign-slide{flex:0 0 100%;min-width:0}.campaign-slide img{width:100%;height:auto;display:block;aspect-ratio:1672/700}.campaign-controls{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:8px clamp(16px,4vw,64px);min-height:58px;background:#000}.campaign-label{font-size:12px;color:#ffe100;letter-spacing:.12em;font-weight:900}.campaign-dots{display:flex;gap:1px}.campaign-dot{display:grid;place-items:center;width:36px;height:40px;border:0;background:transparent;cursor:pointer}.campaign-dot span{display:block;width:10px;height:10px;border:1px solid #fff;border-radius:50%}.campaign-dot[aria-pressed="true"] span{background:#ffe100;border-color:#ffe100}.campaign-pause{justify-self:end;min-height:40px;border:0;background:transparent;color:#fff;font:700 11px Arial;cursor:pointer;letter-spacing:.08em;text-transform:uppercase}.campaign-pause span{margin-left:5px}.campaign-dot:focus-visible,.campaign-pause:focus-visible{outline:2px solid #ffe100;outline-offset:2px}@media(max-width:760px){.nav .wrap{min-height:84px;padding:16px 0 18px}.nav .logo img{width:min(190px,50vw)}.header-checkerboard{height:16px;background-size:16px 16px}.campaign-controls{grid-template-columns:1fr auto auto;gap:4px;padding:4px 12px}.campaign-dot{width:28px}.campaign-label{font-size:10px;letter-spacing:.04em}.campaign-pause span{display:none}.campaign-pause{min-width:36px;font-size:16px}}@media(prefers-reduced-motion:reduce){.campaign-track{transition:none}}
 
+/* Editorial brand introduction — image fades into the copy panel. */
+.brand-intro{position:relative;isolation:isolate;overflow:hidden;background:#181818;padding:clamp(52px,6.2vw,94px) 0;min-height:490px;display:flex;align-items:center}
+.brand-intro .wrap{position:relative;z-index:2;display:block}
+.brand-story{width:53%;max-width:690px;padding-right:clamp(12px,3vw,48px)}
+.brand-story .eyebrow{margin:0 0 18px;color:#ffe100}
+.brand-intro h2{font-size:clamp(2rem,3.4vw,3.6rem);margin-bottom:26px;line-height:1.08}
+.brand-intro-copy{font-size:clamp(.95rem,1.14vw,1.07rem);line-height:1.65;color:#e1e1e1}
+.brand-intro-visual{position:absolute;inset:0 0 0 49%;z-index:0;overflow:hidden}
+.brand-intro-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:54% 48%}
+.brand-intro-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#181818 0%,rgba(24,24,24,.93) 5%,rgba(24,24,24,.57) 20%,rgba(24,24,24,.12) 40%,transparent 60%);pointer-events:none}
+@media(max-width:760px){.brand-intro{display:block;min-height:0;padding:40px 0 0}.brand-story{width:100%;max-width:none;padding:0}.brand-intro h2{margin-bottom:20px}.brand-intro-visual{position:relative;inset:auto;width:100%;height:clamp(230px,65vw,440px);margin-top:12px}.brand-intro-visual img{object-position:50% 40%}.brand-intro-visual:after{background:linear-gradient(180deg,#181818 0%,rgba(24,24,24,.85) 8%,rgba(24,24,24,.35) 28%,transparent 55%)}.brand-intro .wrap{margin:0 auto}.brand-intro{display:flex;flex-direction:column}.brand-intro-visual{order:2}.brand-intro .wrap{order:1}}
+
+/* Editorial concept: washed charcoal, aged paper, mustard, restrained punk red. */
+:root{--bg:#171717;--bg-soft:#202020;--paper:#e5e0d6;--red:#e1b941;--muted:#b9b6af;--line:#383835;--punk:#c52932;--wide:1280px}
+body{background:var(--bg);color:var(--paper)}
+.notice{background:#e1b941;color:#171717;border:0;padding:9px 14px;letter-spacing:.16em}
+.nav{background:#171717;position:relative;border:0}.nav .wrap{min-height:106px;padding:22px 0 26px;gap:24px}.nav .logo img{width:clamp(210px,25vw,320px);mix-blend-mode:screen}nav{gap:clamp(15px,2.5vw,36px)}nav a{font-size:12px;color:var(--paper)}nav a:hover{color:var(--red)}
+.header-checkerboard{height:12px;background:conic-gradient(#171717 0deg 90deg,#e5e0d6 90deg 180deg,#171717 180deg 270deg,#e5e0d6 270deg 360deg) 0 0 / 12px 12px;border:0}
+.campaign{background:#171717;border:0}.campaign-slide{position:relative;isolation:isolate;min-height:clamp(370px,40vw,570px);overflow:hidden;display:flex;align-items:center;background:#171717}.campaign-slide img{position:absolute;inset:0 0 0 auto;width:67%;height:100%;object-fit:cover;object-position:center;aspect-ratio:auto;z-index:-2;filter:saturate(.85) contrast(.96)}.campaign-slide:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#171717 0%,#171717 29%,rgba(23,23,23,.94) 35%,rgba(23,23,23,.52) 47%,transparent 66%)}
+.campaign-copy{width:55%;padding:40px 0 44px max(48px,calc((100vw - 1280px)/2));position:relative}.issue{color:#aba89e;font-size:10px;letter-spacing:.2em;font-weight:800;margin:0 0 30px}.campaign-copy .eyebrow{color:#e1b941;margin:0 0 14px}.campaign-title{font-family:Impact,'Arial Black',Arial,sans-serif;font-size:clamp(58px,7.2vw,112px);font-weight:900;line-height:.86;letter-spacing:-.055em;font-style:italic;transform:rotate(-2deg);transform-origin:left center;color:#e5e0d6;margin:0 0 30px;text-shadow:1px 1px #171717}.campaign-title:after{content:'';display:block;width:clamp(90px,20vw,260px);height:9px;margin-top:18px;background:#c52932;clip-path:polygon(0 25%,98% 0,93% 65%,2% 100%)}.campaign-desc{font-size:15px;color:#d0cdc5;margin:0;line-height:1.45}
+.campaign-controls{background:#202020;border-top:1px solid #383835;min-height:54px}.campaign-label{color:#e1b941}.campaign-dot span{border-color:#b9b6af}.campaign-dot[aria-pressed=true] span{background:#e1b941;border-color:#e1b941}.campaign-pause{color:#e5e0d6}.campaign-dot:focus-visible,.campaign-pause:focus-visible{outline-color:#e1b941}
+.shop-cats{background:#e5e0d6;color:#171717;padding:60px 0 50px}.cat-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:25px}.cat-head .eyebrow,.collection .eyebrow{color:#6c4c09;margin:0 0 12px}.cat-head h2,.collection h2{font-family:Impact,'Arial Black',Arial,sans-serif;font-weight:900;font-size:clamp(34px,4vw,60px);letter-spacing:-.045em;line-height:1;margin:0;color:#171717;font-style:italic}.cat-head>p{font-size:14px;margin:0;color:#4d4a43}.cat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cat-card{background:#171717;color:#e5e0d6;scroll-margin-top:20px;overflow:hidden}.cat-photo{aspect-ratio:1.35;overflow:hidden;background:#242424}.cat-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;filter:saturate(.8)}.cat-info{padding:18px 19px 22px;position:relative}.cat-no{font-size:11px;font-weight:bold;letter-spacing:.12em;color:#e1b941}.cat-info h3{font-size:clamp(23px,3vw,36px);letter-spacing:-.045em;margin:7px 0 6px;font-style:italic;font-weight:900}.cat-info p{font-size:13px;color:#c4c0b7;margin:0 0 15px}.cat-info small{color:#e1b941;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.collection{background:#f2eee6;color:#171717;border-top:1px solid #cbc5b9;padding:44px 0 62px}.collection .sectionhead h2{color:#171717;font-size:clamp(34px,4vw,56px)}.sectionhead p{color:#59544b}.product .image{background:#ded9cf;border:1px solid #d2ccc0;aspect-ratio:1.3}.product .image:after{color:#5c554a}.product strong{color:#171717}.product small{color:#6c4c09}
+.brand-intro{background:#171717;border:0;min-height:510px}.brand-intro .wrap{position:relative}.brand-story .eyebrow{color:#e1b941}.brand-intro h2{color:#e5e0d6;font-weight:500;line-height:1.12;font-size:clamp(2rem,3.5vw,3.6rem)}.brand-intro h2 strong{font-weight:900}.brand-intro-visual:after{background:linear-gradient(90deg,#171717 0%,rgba(23,23,23,.93) 8%,rgba(23,23,23,.5) 26%,transparent 68%)}.brand-intro-copy{color:#d2cec5}.about{background:#242424;border-color:#383835;padding:60px 0}.about h2{color:#e5e0d6;font-size:clamp(42px,6vw,72px)}.about .eyebrow{color:#e1b941}.about-mark img,.foot .logo img{mix-blend-mode:screen}.foot{background:#171717}.draft{color:#e1b941}
+@media(max-width:760px){.nav .wrap{min-height:0;justify-content:center;padding:16px 0 20px;gap:16px}.nav .logo img{width:235px}nav{width:100%;justify-content:center;gap:clamp(12px,3.4vw,25px);flex-wrap:wrap}nav a{font-size:10px}.header-checkerboard{height:10px;background-size:10px 10px}.campaign-slide{display:flex;align-items:flex-end;min-height:440px}.campaign-slide img{inset:0;width:100%;height:100%;object-position:center top}.campaign-slide:before{background:linear-gradient(0deg,#171717 0%,rgba(23,23,23,.94) 19%,rgba(23,23,23,.65) 35%,transparent 67%)}.campaign-copy{width:100%;padding:24px 24px 25px}.campaign-title{font-size:clamp(49px,12vw,76px);margin-bottom:12px}.campaign-title:after{height:6px;margin-top:12px}.issue{display:none}.campaign-copy .eyebrow{margin-bottom:10px}.campaign-desc{font-size:13px}.shop-cats{padding:34px 0}.cat-head{display:block;margin-bottom:20px}.cat-head>p{margin-top:10px}.cat-grid{grid-template-columns:1fr;gap:16px}.cat-photo{aspect-ratio:1.65}.cat-info{padding:14px 16px 18px}.collection{padding:34px 0 42px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product figcaption{display:block}.product small{display:block;margin-top:6px}.product strong{font-size:14px}.product .image:after{font-size:7px;bottom:6px;left:6px}.brand-intro{min-height:0}.brand-intro-visual:after{background:linear-gradient(180deg,#171717 0%,rgba(23,23,23,.8) 10%,transparent 55%)}.about{padding:40px 0}}
+@media(max-width:350px){.cards{grid-template-columns:1fr}.campaign-title{font-size:44px}}
+
+/* Restored original black header and monochrome checkerboard */
+.nav{background:#000;position:relative;border:0}
+.nav .wrap{min-height:112px;padding:24px 0;gap:28px}
+.nav .logo img{width:clamp(210px,25vw,320px);mix-blend-mode:normal}
+.nav nav a{color:#fff}.nav nav a:hover{color:var(--red)}
+.header-checkerboard{height:20px;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 20px 20px;border:0}
+@media(max-width:760px){.nav .wrap{min-height:0;padding:18px 0 20px;gap:18px}.nav .logo img{width:235px;max-width:100%}.header-checkerboard{height:16px;background-size:16px 16px}}
+
+/* Grunge editorial test: bold condensed type and restrained print texture. */
+:root{--punk:#c63b39;--paper:#e8e3d8;--red:#e1b941;--bg:#191919}
+.campaign-slide{background:#191919;min-height:clamp(400px,42vw,600px)}
+.campaign-slide img{width:76%;filter:saturate(.78) contrast(1.12) brightness(1.04)}
+.campaign-slide:before{background:linear-gradient(90deg,#191919 0%,#191919 21%,rgba(25,25,25,.92) 31%,rgba(25,25,25,.52) 43%,transparent 66%)}
+.campaign-slide:after,.shop-cats:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23888' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");opacity:.12;mix-blend-mode:soft-light;z-index:0}
+.campaign-copy{width:53%;z-index:1;padding-top:54px;padding-bottom:52px}
+.campaign-copy .issue{font-family:monospace;letter-spacing:.1em;font-size:12px;color:#b9b5a9;margin-bottom:20px}
+.campaign-copy .eyebrow{display:inline-block;background:#c63b39;color:#fff;padding:7px 11px;transform:rotate(-2deg);font-size:12px;letter-spacing:.12em;margin-bottom:15px}
+.campaign-title,.cat-head h2,.collection h2,.cat-info h3{font-family:'Noto Sans Display ExtraCondensed','Impact','Arial Narrow',Arial,sans-serif;font-weight:900;font-style:italic;letter-spacing:-.025em}
+.campaign-title{font-size:clamp(80px,9.4vw,146px);line-height:.84;transform:rotate(-3deg);margin-bottom:24px;text-shadow:3px 3px 0 #191919}
+.campaign-title:after{width:72%;height:9px;margin-top:16px;background:#c63b39;clip-path:polygon(0 27%,19% 19%,25% 29%,46% 8%,53% 18%,98% 0,95% 73%,78% 70%,52% 96%,38% 83%,0 100%)}
+.campaign-desc{font-size:16px;color:#e8e3d8;max-width:28ch}
+.campaign-controls{background:#101010}.campaign-label{font-family:monospace;letter-spacing:.08em}
+.shop-cats{position:relative;isolation:isolate;background:#e8e3d8;padding-top:44px}.shop-cats:before{z-index:-1;mix-blend-mode:multiply;opacity:.15}.cat-head .eyebrow{font-family:monospace;color:#87312e;letter-spacing:.12em}.cat-head h2,.collection h2{font-size:clamp(42px,5vw,78px);line-height:.95}.cat-head>p{font-family:monospace;text-transform:uppercase;font-size:12px}.cat-card{border:2px solid #191919}.cat-photo{aspect-ratio:1.4}.cat-photo img{filter:saturate(.72) contrast(1.12)}.cat-info{border-top:4px solid #c63b39}.cat-info h3{font-size:clamp(32px,4vw,48px);line-height:1}.cat-info .cat-no{font-family:monospace}
+@media(max-width:760px){.campaign-slide{min-height:490px}.campaign-slide img{width:100%;object-position:50% 18%;filter:saturate(.78) contrast(1.12)}.campaign-slide:before{background:linear-gradient(0deg,#191919 0%,rgba(25,25,25,.96) 18%,rgba(25,25,25,.76) 34%,transparent 73%)}.campaign-copy{width:100%;padding:24px 22px 28px}.campaign-title{font-size:clamp(67px,17vw,95px);margin-bottom:16px}.campaign-title:after{height:7px;margin-top:12px;width:58%}.campaign-copy .eyebrow{font-size:10px;margin-bottom:13px}.campaign-desc{font-size:14px}.shop-cats{padding-top:30px}.cat-head h2{font-size:46px}}
+
+/* Black-on-black editorial palette */
+:root{--bg:#000;--bg-soft:#151515;--paper:#f2f0ea;--red:#d9696d;--punk:#b52b32;--muted:#b5b5b5;--line:#292929}
+body,.nav,.foot{background:#000;color:var(--paper)}
+.notice{background:#151515;color:var(--paper);border-bottom:1px solid #292929}
+.campaign,.campaign-slide{background:#000}.campaign-slide:before{background:linear-gradient(90deg,#000 0%,#000 20%,rgba(0,0,0,.94) 31%,rgba(0,0,0,.48) 49%,transparent 71%)}
+.campaign-title{color:var(--paper);text-shadow:3px 3px 0 #000}.campaign-title:after{background:var(--punk)}.campaign-copy .eyebrow{background:var(--punk);color:#fff}.campaign-desc{color:var(--paper)}
+.campaign-controls{background:#080808;border-color:#292929}.campaign-label{color:var(--paper)}.campaign-dot[aria-pressed=true] span{background:#d9696d;border-color:#d9696d}.campaign-dot:focus-visible,.campaign-pause:focus-visible{outline-color:#d9696d}
+.shop-cats,.collection{background:#000;color:var(--paper);border-top:1px solid #292929}.shop-cats:before{mix-blend-mode:soft-light;opacity:.09}.cat-head .eyebrow,.collection .eyebrow,.brand-story .eyebrow,.about .eyebrow{color:var(--red)}.cat-head h2,.collection .sectionhead h2,.about h2{color:var(--paper)}.cat-head>p,.sectionhead p{color:var(--muted)}
+.cat-card{background:#151515;color:var(--paper);border:1px solid #292929}.cat-info{border-top:3px solid var(--punk)}.cat-info .cat-no,.cat-info small{color:var(--red)}.cat-info p{color:#b5b5b5}
+.product .image{background:linear-gradient(150deg,#252525,#121212);border:1px solid #333}.product .image:after{color:#b5b5b5}.product strong{color:var(--paper)}.product small{color:var(--red)}
+.brand-intro{background:#0b0b0b;border-top:1px solid #292929}.brand-intro h2{color:var(--paper)}.brand-intro-visual:after{background:linear-gradient(90deg,#0b0b0b 0%,rgba(11,11,11,.93) 8%,rgba(11,11,11,.5) 26%,transparent 68%)}
+.about{background:#151515;border-color:#292929}.draft{color:var(--red)}
+@media(max-width:760px){.campaign-slide:before{background:linear-gradient(0deg,#000 0%,rgba(0,0,0,.96) 18%,rgba(0,0,0,.7) 35%,transparent 73%)}.brand-intro-visual:after{background:linear-gradient(180deg,#0b0b0b 0%,rgba(11,11,11,.8) 10%,transparent 55%)}}
+
+/* Acid lime — restrained magazine-inspired accent */
+:root{--red:#B8F52A;--punk:#B8F52A;--paper:#F2F0EA;--bg:#000;--muted:#b5b5b5}
+.notice{background:#B8F52A;color:#000;border:0;padding:9px 14px}
+.campaign-copy .eyebrow{background:#B8F52A;color:#000}
+.campaign-title:after{background:#B8F52A;height:7px;width:54%}
+.campaign-label{color:#B8F52A}
+.campaign-dot[aria-pressed=true] span{background:#B8F52A;border-color:#B8F52A}
+.campaign-dot:focus-visible,.campaign-pause:focus-visible{outline-color:#B8F52A}
+.cat-info{border-top:2px solid #B8F52A}
+.btn{background:#B8F52A;border-color:#B8F52A;color:#000}
+@media(max-width:760px){.campaign-title:after{height:5px;width:50%}}
+
+/* Barlow type system — original artwork remains unchanged. */
+:root{--headline:'Barlow Condensed','Noto Sans Display Condensed','Arial Narrow',sans-serif;--body:'Barlow','Noto Sans',Arial,sans-serif}
+body{font-family:var(--body);font-weight:400}
+.campaign-title{font-family:var(--headline);font-weight:900;font-style:italic;letter-spacing:-.025em;line-height:.86}
+.cat-head h2,.collection .sectionhead h2,.about h2,.cat-info h3{font-family:var(--headline);font-weight:800;font-style:normal;letter-spacing:0;line-height:.98}
+.brand-intro h2{font-family:var(--headline);font-weight:700;letter-spacing:-.015em}.brand-intro h2 strong{font-weight:800}
+nav a,.notice,.eyebrow,.btn,.campaign-label,.campaign-pause,.campaign-copy .issue,.strip .wrap,.cat-info small,.product small,.draft{font-family:var(--headline);font-weight:700;letter-spacing:.1em}
+nav a{font-size:16px}.notice{font-size:13px}.campaign-copy .eyebrow{font-size:15px}.campaign-label{font-size:15px}.campaign-copy .issue{font-size:14px}.btn{font-size:15px}.cat-head .eyebrow{font-size:15px}.cat-head>p{font-family:var(--body)}
+@media(max-width:760px){nav a{font-size:13px}.campaign-copy .eyebrow{font-size:13px}.campaign-label{font-size:13px}.campaign-title{font-size:clamp(64px,16vw,95px)}}
+
+
+/* Production catalogue integration and navigation accessibility. */
 .printful-products .product .image:after{content:none}.printful-products .product img{width:100%;height:100%;object-fit:contain;display:block;background:#171717}
-
-.logo{display:inline-flex;align-items:center;flex-shrink:0}.logo img{display:block;width:clamp(160px,20vw,245px);height:auto}.foot .logo img{width:170px}.about-copy h2{margin-bottom:24px}.about-mark{margin:0;display:grid;place-items:center}.about-mark img{display:block;width:min(100%,390px);height:auto}.about{background:#000}@media(max-width:760px){.logo img{width:185px}.about-mark img{width:min(75%,300px)}.about-mark{margin-top:10px}}
+[id]{scroll-margin-top:130px}
+@media(max-width:760px){[id]{scroll-margin-top:155px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,900&amp;family=Barlow:wght@400&amp;display=swap">
 </head>
 <body>
 <div class="notice">THRASHGUARD / STORE IN DEVELOPMENT</div>
-<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div><div class="header-checkerboard" aria-hidden="true"></div></header>
+<header class="nav"><div class="wrap"><a aria-label="Thrashguard homepage" class="logo" href="#top"><img alt="Thrashguard" height="474" src="assets/thrashguard-original-wordmark.webp" width="2048"/></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#bjj">BJJ</a><a href="#surf">Surf</a><a href="#lifestyle">Lifestyle</a><a href="#about">About</a></nav></div><div aria-hidden="true" class="header-checkerboard"></div></header>
 <main id="top">
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-copy">
-        <p class="eyebrow">Independent clothing / 001</p>
-        <h1>Blackout<em>energy.</em></h1>
-        <p class="lead">Independent clothing. Bold graphics. The first collection is coming.</p>
-        <ul class="hero-meta" aria-label="Brand direction tags">
-          <li>Black base</li>
-          <li>Checkerboard signature</li>
-          <li>Streetwear attitude</li>
-        </ul>
-        <div class="hero-actions">
-          <a href="#collection" class="btn">Explore collection <span aria-hidden="true">↗</span></a>
-          <a href="#about" class="btn secondary">About Thrashguard <span aria-hidden="true">↘</span></a>
-        </div>
-      </div>
-      <figure class="art"><img src="assets/thrashguard-nogi-hero.webp" width="1440" height="810" alt="Two no-gi grapplers in Thrashguard rashguards and grappling shorts, wrestling against a black-and-white checkerboard." fetchpriority="high"></figure>
-    </div>
-  </section>
-  <section class="brand-intro" aria-labelledby="brand-intro-title">
-    <div class="wrap">
-      <h2 id="brand-intro-title">Born from the worlds of <strong>Brazilian Jiu Jitsu, Surfing, and Skateboarding</strong>.</h2>
-      <div class="brand-intro-copy">
-        <p>We create bold, alternative designs for BJJ rashguards, surf rashguards, and lifestyle clothing inspired by the cultures, attitude, and creativity of these worlds. Thrashguard is for people who have grown up in one or more of these communities and want something that feels authentic to who they are.</p>
-        <p>Our goal is to break away from the repetitive, predictable designs that dominate combat and surf apparel, offering something more creative, expressive, and distinctive.</p>
-      </div>
-    </div>
-  </section>
-  <div class="strip"><div class="wrap"><span>01 / THRASHGUARD</span><span>INDEPENDENT CLOTHING</span><span>FIRST COLLECTION / COMING SOON</span></div></div>
-  <section class="collection" id="collection"><div class="wrap"><p class="eyebrow">Collection concept</p><div class="sectionhead"><h2>First drop.</h2><p id="catalogue-status" aria-live="polite">Proposed product categories for the storefront. Final garments and pricing are yet to be confirmed.</p></div><div class="cards">
-    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 28L113 20Q130 40 147 20L169 28L229 53L207 99L179 86V178H81V86L53 99L31 53Z" fill="#191919" stroke="#575757" stroke-width="1.5"/><path d="M113 20Q130 49 147 20" stroke="#555" stroke-width="6" fill="none"/><text x="130" y="91" text-anchor="middle" font-size="13" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-1">THRASHGUARD</text></svg></div><figcaption><strong>Graphic T-shirts</strong><small>Proposed</small></figcaption></figure>
-    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 47Q97 4 130 6Q163 4 169 47L189 55L218 161L192 169L177 108L177 185H83V108L68 169L42 161L71 55Z" fill="#1c1c1c" stroke="#595959" stroke-width="1.5"/><path d="M103 41Q130 2 157 41L130 65Z" fill="#111" stroke="#555"/><path d="M119 58L116 89M141 58L144 89M100 151L111 132H149L160 151L156 166H104Z" fill="none" stroke="#555" stroke-width="2"/><text x="130" y="107" text-anchor="middle" font-size="11" font-weight="900" font-style="italic" fill="#f5f3ee" letter-spacing="-.5">THRASHGUARD</text></svg></div><figcaption><strong>Hoodies</strong><small>Proposed</small></figcaption></figure>
-    <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M54 124Q43 42 120 29Q198 24 212 120L193 141L87 145Z" fill="#202020" stroke="#5b5b5b" stroke-width="1.5"/><path d="M54 124Q111 109 193 141Q229 162 193 174Q155 186 79 152Z" fill="#141414" stroke="#5b5b5b" stroke-width="1.5"/><path d="M120 29Q147 55 143 122" fill="none" stroke="#555"/><text x="119" y="101" text-anchor="middle" font-size="22" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-2">TG</text></svg></div><figcaption><strong>Accessories</strong><small>Proposed</small></figcaption></figure>
-  </div></div></section>
-  <section class="about" id="about"><div class="wrap"><div class="about-copy"><p class="eyebrow">The brand</p><h2>Thrashguard<br>Clothing.</h2><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div><figure class="about-mark"><img src="assets/thrashguard-tg.svg" width="855" height="558" alt="TG — Thrashguard monogram" loading="lazy"></figure></div></section>
+<section aria-label="Thrashguard campaign" aria-roledescription="carousel" class="campaign">
+<div class="campaign-window"><div class="campaign-track"><div aria-hidden="false" aria-label="1 of 3: No-gi BJJ" aria-roledescription="slide" class="campaign-slide" role="group"><img alt="Two athletes grappling in black Thrashguard rashguards with checkerboard side panels and matching shorts." decoding="async" height="700" src="assets/campaign-bjj.webp" width="995"/><div class="campaign-copy"><p class="issue">THRASHGUARD / VOL. 01</p><p class="eyebrow">01 / NO-GI BJJ</p><h1 class="campaign-title">BUILT FOR<br/>THE MAT.</h1><p class="campaign-desc">No-gi rashguards &amp; grappling shorts.</p></div></div><div aria-hidden="true" aria-label="2 of 3: Surf" aria-roledescription="slide" class="campaign-slide" role="group"><img alt="A surfer riding a wave in a pink-to-purple gradient Thrashguard rashguard." decoding="async" height="700" src="assets/campaign-surf.webp" width="1028"/><div class="campaign-copy"><p class="issue">THRASHGUARD / VOL. 01</p><p class="eyebrow">02 / SURF</p><h2 class="campaign-title">CHASE<br/>THE SWELL.</h2><p class="campaign-desc">Surf rashguards with a different attitude.</p></div></div><div aria-hidden="true" aria-label="3 of 3: Streetwear" aria-roledescription="slide" class="campaign-slide" role="group"><img alt="Woman in the pink Thrashguard hoodie leaning against a brick wall." decoding="async" height="700" src="assets/campaign-lifestyle.webp" width="811"/><div class="campaign-copy"><p class="issue">THRASHGUARD / VOL. 01</p><p class="eyebrow">03 / LIFESTYLE</p><h2 class="campaign-title">OFF THE<br/>CLOCK.</h2><p class="campaign-desc">Independent clothing for everyday life.</p></div></div></div>
+</div>
+<div class="campaign-controls"><div aria-live="off" class="campaign-label">01 / NO-GI BJJ</div><div class="campaign-dots"><button aria-label="Show No-gi BJJ" aria-pressed="true" class="campaign-dot" data-slide="0" type="button"><span></span></button><button aria-label="Show Surf" aria-pressed="false" class="campaign-dot" data-slide="1" type="button"><span></span></button><button aria-label="Show Streetwear" aria-pressed="false" class="campaign-dot" data-slide="2" type="button"><span></span></button></div><button aria-label="Pause slideshow" class="campaign-pause" type="button">Ⅱ <span>Pause</span></button></div>
+</section><section class="shop-cats" id="collections"><div class="wrap"><div class="cat-head"><div><p class="eyebrow">The range / 001</p><h2>SHOP BY CULTURE.</h2></div><p>Three worlds. One attitude.</p></div><div class="cat-grid"><article class="cat-card" id="bjj"><div class="cat-photo"><img alt="NO-GI BJJ campaign concept" loading="lazy" src="assets/campaign-bjj.webp"/></div><div class="cat-info"><span class="cat-no">01 /</span><h3>NO-GI BJJ</h3><p>Rashguards / grappling shorts</p><small>Coming soon</small></div></article><article class="cat-card" id="surf"><div class="cat-photo"><img alt="SURF campaign concept" loading="lazy" src="assets/campaign-surf.webp"/></div><div class="cat-info"><span class="cat-no">02 /</span><h3>SURF</h3><p>Surf rashguards</p><small>Coming soon</small></div></article><article class="cat-card" id="lifestyle"><div class="cat-photo"><img alt="LIFESTYLE campaign concept" loading="lazy" src="assets/campaign-lifestyle.webp"/></div><div class="cat-info"><span class="cat-no">03 /</span><h3>LIFESTYLE</h3><p>Hoodies / graphic tees</p><small>Coming soon</small></div></article></div></div></section><section class="collection" id="collection"><div class="wrap"><p class="eyebrow">Collection concept</p><div class="sectionhead"><h2>First drop.</h2><p id="catalogue-status" aria-live="polite">Proposed product categories for the storefront. Final garments and pricing are yet to be confirmed.</p></div><div class="cards">
+<figure class="product"><div class="image"><svg aria-hidden="true" viewbox="0 0 260 200"><path d="M91 28L113 20Q130 40 147 20L169 28L229 53L207 99L179 86V178H81V86L53 99L31 53Z" fill="#191919" stroke="#575757" stroke-width="1.5"></path><path d="M113 20Q130 49 147 20" fill="none" stroke="#555" stroke-width="6"></path><text fill="#e5e0d6" font-size="13" font-style="italic" font-weight="900" letter-spacing="-1" text-anchor="middle" x="130" y="91">THRASHGUARD</text></svg></div><figcaption><strong>Graphic T-shirts</strong><small>Proposed</small></figcaption></figure>
+<figure class="product"><div class="image"><svg aria-hidden="true" viewbox="0 0 260 200"><path d="M91 47Q97 4 130 6Q163 4 169 47L189 55L218 161L192 169L177 108L177 185H83V108L68 169L42 161L71 55Z" fill="#1c1c1c" stroke="#595959" stroke-width="1.5"></path><path d="M103 41Q130 2 157 41L130 65Z" fill="#111" stroke="#555"></path><path d="M119 58L116 89M141 58L144 89M100 151L111 132H149L160 151L156 166H104Z" fill="none" stroke="#555" stroke-width="2"></path><text fill="#e5e0d6" font-size="11" font-style="italic" font-weight="900" letter-spacing="-.5" text-anchor="middle" x="130" y="107">THRASHGUARD</text></svg></div><figcaption><strong>Hoodies</strong><small>Proposed</small></figcaption></figure>
+<figure class="product"><div class="image"><svg aria-hidden="true" viewbox="0 0 260 200"><path d="M54 124Q43 42 120 29Q198 24 212 120L193 141L87 145Z" fill="#202020" stroke="#5b5b5b" stroke-width="1.5"></path><path d="M54 124Q111 109 193 141Q229 162 193 174Q155 186 79 152Z" fill="#141414" stroke="#5b5b5b" stroke-width="1.5"></path><path d="M120 29Q147 55 143 122" fill="none" stroke="#555"></path><text fill="#e5e0d6" font-size="22" font-style="italic" font-weight="900" letter-spacing="-2" text-anchor="middle" x="119" y="101">TG</text></svg></div><figcaption><strong>Accessories</strong><small>Proposed</small></figcaption></figure>
+</div></div></section>
+<section aria-labelledby="brand-intro-title" class="brand-intro"><div class="brand-intro-visual"><img alt="No-gi athletes training in Thrashguard checkerboard rashguards." height="700" loading="lazy" src="assets/campaign-brand-story.webp" width="990"/></div>
+<div class="wrap">
+<div class="brand-story"><p class="eyebrow">The Thrashguard identity / 002</p><h2 id="brand-intro-title">Born from the worlds of <strong>Brazilian Jiu Jitsu and Surfing</strong>.</h2><div class="brand-intro-copy">
+<p>We create bold, alternative designs for BJJ rashguards, surf rashguards, and lifestyle clothing inspired by the cultures, attitude, and creativity of these worlds. Thrashguard is for people who have grown up in one or more of these communities and want something that feels authentic to who they are.</p>
+<p>Our goal is to break away from the repetitive, predictable designs that dominate combat and surf apparel, offering something more creative, expressive, and distinctive.</p>
+</div></div></div>
+</section>
+
+
+<section class="about" id="about"><div class="wrap"><div class="about-copy"><p class="eyebrow">The brand</p><h2>Thrashguard<br/>Clothing.</h2><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div><figure class="about-mark"><img alt="TG — Thrashguard monogram" height="1535" src="assets/thrashguard-original-tg.webp" width="2047"/></figure></div></section>
 </main>
-<footer class="foot"><div class="wrap"><a href="#top" class="logo"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
-<script src="printful-catalogue.js" defer></script>
+<footer class="foot"><div class="wrap"><a class="logo" href="#top"><img alt="Thrashguard" height="474" src="assets/thrashguard-original-wordmark.webp" width="2048"/></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
+<script>
+(()=>{const root=document.querySelector('.campaign'),track=root.querySelector('.campaign-track'),slides=[...root.querySelectorAll('.campaign-slide')],dots=[...root.querySelectorAll('.campaign-dot')],pause=root.querySelector('.campaign-pause'),label=root.querySelector('.campaign-label');const names=['NO-GI BJJ','SURF','LIFESTYLE'];let index=0,timer=null,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,focused=false,touchStart=null;function render(next,manual=false){index=(next+slides.length)%slides.length;track.style.transform=`translateX(-${index*100}%)`;root.dataset.active=index;slides.forEach((s,i)=>s.setAttribute('aria-hidden',String(i!==index)));dots.forEach((d,i)=>d.setAttribute('aria-pressed',String(i===index)));label.textContent=`0${index+1} / ${names[index]}`;if(manual)label.setAttribute('aria-live','polite');else label.setAttribute('aria-live','off');}function update(){clearInterval(timer);timer=null;pause.innerHTML=playing?'Ⅱ <span>Pause</span>':'▶ <span>Play</span>';pause.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow');if(playing&&!hover&&!focused&&!document.hidden)timer=setInterval(()=>render(index+1),3500);}function manual(i){render(i,true);update();}dots.forEach((d,i)=>d.onclick=()=>manual(i));pause.onclick=()=>{playing=!playing;update()};root.addEventListener('mouseenter',()=>{hover=true;update()});root.addEventListener('mouseleave',()=>{hover=false;update()});root.addEventListener('focusin',()=>{focused=true;update()});root.addEventListener('focusout',e=>{if(!root.contains(e.relatedTarget)){focused=false;update()}});root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();manual(index+(e.key==='ArrowLeft'?-1:1))}});root.querySelector('.campaign-window').addEventListener('touchstart',e=>{touchStart=e.changedTouches[0].clientX},{passive:true});root.querySelector('.campaign-window').addEventListener('touchend',e=>{if(touchStart===null)return;const dx=e.changedTouches[0].clientX-touchStart;if(Math.abs(dx)>45)manual(index+(dx<0?1:-1));touchStart=null},{passive:true});document.addEventListener('visibilitychange',update);render(0);update();})();
+</script><script src="printful-catalogue.js" defer></script>
 </body></html>
