@@ -82,6 +82,16 @@ h1 em{display:block;color:var(--red);font-style:inherit}
   .about .wrap{grid-template-columns:1fr}.about{padding:48px 0}
   .foot .wrap{flex-wrap:wrap}
 }
+
+/* Brand introduction directly below the hero */
+.brand-intro{background:#000;color:var(--paper);padding:clamp(48px,7vw,96px) 0;border-bottom:1px solid var(--line)}
+.brand-intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.brand-intro h2{font-size:clamp(2rem,3.7vw,3.65rem);line-height:1.12;letter-spacing:-.045em;font-weight:500;margin:0;overflow-wrap:break-word}
+.brand-intro h2 strong{font-weight:900}
+.brand-intro-copy{max-width:64ch;font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.75;color:#e0e0e0}
+.brand-intro-copy p{margin:0 0 1.15em}
+.brand-intro-copy p:last-child{margin-bottom:0}
+@media(max-width:760px){.brand-intro .wrap{grid-template-columns:minmax(0,1fr);gap:22px}}
 </style>
 </head>
 <body>
@@ -105,6 +115,15 @@ h1 em{display:block;color:var(--red);font-style:inherit}
         </div>
       </div>
       <figure class="art"><img src="assets/thrashguard-nogi-hero.webp" width="1440" height="810" alt="Two no-gi grapplers in Thrashguard rashguards and grappling shorts, wrestling against a black-and-white checkerboard." fetchpriority="high"></figure>
+    </div>
+  </section>
+  <section class="brand-intro" aria-labelledby="brand-intro-title">
+    <div class="wrap">
+      <h2 id="brand-intro-title">Born from the worlds of <strong>Brazilian Jiu Jitsu, surfing, and skateboarding</strong>.</h2>
+      <div class="brand-intro-copy">
+        <p>We create bold, alternative designs for BJJ rashguards, surf rashguards, and lifestyle clothing inspired by the cultures, attitude, and creativity of these worlds. Thrashguard is for people who have grown up in one or more of these communities and want something that feels authentic to who they are.</p>
+        <p>Our goal is to break away from the repetitive, predictable designs that dominate combat and surf apparel, offering something more creative, expressive, and distinctive.</p>
+      </div>
     </div>
   </section>
   <div class="strip"><div class="wrap"><span>01 / THRASHGUARD</span><span>INDEPENDENT CLOTHING</span><span>FIRST COLLECTION / COMING SOON</span></div></div>
