@@ -94,11 +94,13 @@ h1 em{display:block;color:var(--red);font-style:inherit}
 @media(max-width:760px){.brand-intro .wrap{grid-template-columns:minmax(0,1fr);gap:22px}}
 
 .printful-products .product .image:after{content:none}.printful-products .product img{width:100%;height:100%;object-fit:contain;display:block;background:#171717}
+
+.logo{display:inline-flex;align-items:center;flex-shrink:0}.logo img{display:block;width:clamp(160px,20vw,245px);height:auto}.foot .logo img{width:170px}.about-copy h2{margin-bottom:24px}.about-mark{margin:0;display:grid;place-items:center}.about-mark img{display:block;width:min(100%,390px);height:auto}.about{background:#000}@media(max-width:760px){.logo img{width:185px}.about-mark img{width:min(75%,300px)}.about-mark{margin-top:10px}}
 </style>
 </head>
 <body>
 <div class="notice">THRASHGUARD / STORE IN DEVELOPMENT</div>
-<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage">THRASH<span>GUARD</span></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div></header>
+<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div></header>
 <main id="top">
   <section class="hero">
     <div class="wrap">
@@ -134,8 +136,8 @@ h1 em{display:block;color:var(--red);font-style:inherit}
     <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M91 47Q97 4 130 6Q163 4 169 47L189 55L218 161L192 169L177 108L177 185H83V108L68 169L42 161L71 55Z" fill="#1c1c1c" stroke="#595959" stroke-width="1.5"/><path d="M103 41Q130 2 157 41L130 65Z" fill="#111" stroke="#555"/><path d="M119 58L116 89M141 58L144 89M100 151L111 132H149L160 151L156 166H104Z" fill="none" stroke="#555" stroke-width="2"/><text x="130" y="107" text-anchor="middle" font-size="11" font-weight="900" font-style="italic" fill="#f5f3ee" letter-spacing="-.5">THRASHGUARD</text></svg></div><figcaption><strong>Hoodies</strong><small>Proposed</small></figcaption></figure>
     <figure class="product"><div class="image"><svg viewBox="0 0 260 200" aria-hidden="true"><path d="M54 124Q43 42 120 29Q198 24 212 120L193 141L87 145Z" fill="#202020" stroke="#5b5b5b" stroke-width="1.5"/><path d="M54 124Q111 109 193 141Q229 162 193 174Q155 186 79 152Z" fill="#141414" stroke="#5b5b5b" stroke-width="1.5"/><path d="M120 29Q147 55 143 122" fill="none" stroke="#555"/><text x="119" y="101" text-anchor="middle" font-size="22" font-weight="900" font-style="italic" fill="#ff5a36" letter-spacing="-2">TG</text></svg></div><figcaption><strong>Accessories</strong><small>Proposed</small></figcaption></figure>
   </div></div></section>
-  <section class="about" id="about"><div class="wrap"><div><p class="eyebrow">The brand</p><h2>Thrashguard<br>Clothing.</h2></div><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div></section>
+  <section class="about" id="about"><div class="wrap"><div class="about-copy"><p class="eyebrow">The brand</p><h2>Thrashguard<br>Clothing.</h2><p>Thrashguard is an independent clothing brand in development. Our first collection is coming soon.</p></div><figure class="about-mark"><img src="assets/thrashguard-tg.svg" width="855" height="558" alt="TG — Thrashguard monogram" loading="lazy"></figure></div></section>
 </main>
-<footer class="foot"><div class="wrap"><a href="#top" class="logo">THRASH<span>GUARD</span></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
+<footer class="foot"><div class="wrap"><a href="#top" class="logo"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><small>thrashguard.store</small><span class="draft">Coming soon</span></div></footer>
 <script src="printful-catalogue.js" defer></script>
 </body></html>
