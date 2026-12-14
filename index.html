@@ -28,7 +28,7 @@ nav{display:flex;align-items:center;gap:30px}
 nav a,.status{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
 .status{color:var(--muted)}
 .hero{overflow:hidden;border-bottom:1px solid var(--line);position:relative;background:var(--bg)}
-.hero:before{content:"";position:absolute;inset:0;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 120px 120px;pointer-events:none}
+.header-checkerboard{height:32px;background:conic-gradient(#000 0deg 90deg,#fff 90deg 180deg,#000 180deg 270deg,#fff 270deg 360deg) 0 0 / 32px 32px;pointer-events:none}@media(max-width:760px){.header-checkerboard{height:24px;background-size:24px 24px}}
 
 .hero .wrap{position:relative;z-index:1;min-height:580px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:34px;padding:72px 0}
 .eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:0 0 22px}
@@ -100,7 +100,7 @@ h1 em{display:block;color:var(--red);font-style:inherit}
 </head>
 <body>
 <div class="notice">THRASHGUARD / STORE IN DEVELOPMENT</div>
-<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div></header>
+<header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Thrashguard homepage"><img src="assets/thrashguard-wordmark.svg" width="1024" height="237" alt="Thrashguard"></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#about">About</a></nav><span class="status">Launch pending</span></div><div class="header-checkerboard" aria-hidden="true"></div></header>
 <main id="top">
   <section class="hero">
     <div class="wrap">
@@ -110,7 +110,7 @@ h1 em{display:block;color:var(--red);font-style:inherit}
         <p class="lead">Independent clothing. Bold graphics. The first collection is coming.</p>
         <ul class="hero-meta" aria-label="Brand direction tags">
           <li>Black base</li>
-          <li>Checkerboard hero</li>
+          <li>Checkerboard signature</li>
           <li>Streetwear attitude</li>
         </ul>
         <div class="hero-actions">
